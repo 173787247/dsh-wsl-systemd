@@ -1,5 +1,7 @@
 # dsh-wsl-systemd
 
+> **DSH 0.3.0-rc.1:** verified against DeepSeek Harness `0.3.0-rc.1` (`engines.dsh: ^0.3.0-rc.1`).
+
 > **Languages:** [中文（首页）](./README.md) · **English** (this file)
 
 systemd --user read-only list/show/journal.
@@ -37,8 +39,8 @@ No start/stop/enable. Useful for Ollama user units.
 | Field | Value |
 |-------|-------|
 | **Plugin** | `dsh-wsl-systemd` **0.1.1** |
-| **Minimum dsh** | ≥ **0.1.2** (web UI one-shot `?token=` on Windows relay `:3081`) |
-| **Latest verified** | See [dsh-wsl-kit Compatibility](https://github.com/173787247/dsh-wsl-kit#compatibility-2026-09) (currently **`0.2.3-alpha.4`**) — single source of truth for the suite |
+| **Minimum dsh** | ≥ **0.3.0-rc.1** (web UI one-shot `?token=` on Windows relay `:3081`) |
+| **Latest verified** | See [dsh-wsl-kit Compatibility](https://github.com/173787247/dsh-wsl-kit#compatibility-2026-09) (currently **`0.3.0-rc.1`**) — single source of truth for the suite |
 | **Kit set** | optional (not in `install.sh` / `KIT_SET=daily` by default) |
 
 ## License
